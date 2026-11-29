@@ -1,5 +1,6 @@
-package health;
+package io.github.juliaacarvalho.itaju_bank_api.health;
 
+import io.github.juliaacarvalho.itaju_bank_api.health.HealthController;
 import org.junit.jupiter.api.Test;
 import java.util.Map;
 import static org.assertj.core.api.Assertions.assertThat;
