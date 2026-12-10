@@ -19,4 +19,9 @@ public class ClienteController {
     public ClienteResponse cadastrar(@RequestBody @Valid ClienteRequest request) {
         return service.cadastrar(request);
     }
+
+    @GetMapping("/{id}")
+    public ClienteResponse buscarPorId(@PathVariable Long id) {
+        return service.buscarPorId(id);
+    }
 }
