@@ -26,4 +26,20 @@ public class Cliente {
         this.email = email;
         this.criadoEm = LocalDateTime.now();
     }
+
+    public Long getId() {
+        return id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public LocalDateTime getCriadoEm() {
+        return criadoEm;
+    }
 }
